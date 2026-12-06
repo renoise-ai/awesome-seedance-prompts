@@ -5756,4 +5756,4 @@ Craft the story frame by frame by generating and assembling meaningful narrative
 
 **🌐 [🎬 在画廊中查看](https://renoise.ai/zh-CN/showcase/awesome-seedance-prompts?utm_source=github&utm_medium=readme&utm_campaign=seedance-prompts)** • **🎬 [Seedance 2.0 模型](https://renoise.ai/zh-CN/features/seedance-2?utm_source=github&utm_medium=readme&utm_campaign=seedance-prompts)** • **📝 提交提示词** • **⭐ 点个 Star**
 
-🤖 本 README 由脚本自动生成。最后更新： 2026-12-06T01:30:45.098Z
+🤖 本 README 由脚本自动生成。最后更新： 2026-12-06T12:57:06.825Z
