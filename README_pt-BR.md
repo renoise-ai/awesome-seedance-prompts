@@ -65,7 +65,7 @@ Coleção curada de prompts de geração de vídeo para o Seedance 2.0 da ByteDa
 | 📝 Total de Prompts | **5973** |
 | ⭐ Destaques | **0** |
 | 💡 Dicas & Tutoriais | **2802** |
-| 🔄 Última Atualização | **2026-12-18** |
+| 🔄 Última Atualização | **2026-12-19** |
 
 ---
 
@@ -5756,4 +5756,4 @@ Agradecemos a todos os criadores que compartilharam seus prompts com a comunidad
 
 **🌐 [🎬 Ver na Galeria Web](https://renoise.ai/pt-BR/showcase/awesome-seedance-prompts?utm_source=github&utm_medium=readme&utm_campaign=seedance-prompts)** • **🎬 [modelo Seedance 2.0](https://renoise.ai/pt-BR/features/seedance-2?utm_source=github&utm_medium=readme&utm_campaign=seedance-prompts)** • **📝 Enviar um Prompt** • **⭐ Dar Star**
 
-🤖 Este README é gerado automaticamente. Última atualização: 2026-12-18T20:21:26.505Z
+🤖 Este README é gerado automaticamente. Última atualização: 2026-12-19T04:16:16.362Z
